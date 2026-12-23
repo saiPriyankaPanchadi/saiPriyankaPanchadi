@@ -1,21 +1,21 @@
 <div align="center">
-  <h1>Hi, I'm Sai Priyanka Panchadi 👋</h1>
-  <h3>Principal Frontend Engineer | Frontend Platform, SDUI & Micro-Frontend Architecture</h3>
-  <p>
-    <em>9+ years building scalable, high-performance enterprise web applications across FinTech, Consumer Gaming, Energy, and Telecom.</em>
-  </p>
 
-  <p>
-    <a href="https://linkedin.com">
-      <img src="https://shields.io" alt="LinkedIn" />
-    </a>
-    <a href="mailto:panchadisaipriyanka@gmail.com">
-      <img src="https://shields.io" alt="Email" />
-    </a>
-    <a href="YOUR_PORTFOLIO_URL">
-      <img src="https://shields.io" alt="Portfolio" />
-    </a>
-  </p>
+# Hi, I'm Sai Priyanka Panchadi 👋
+### Principal Frontend Engineer | Frontend Platform, SDUI & Micro-Frontend Architecture
+*9+ years building scalable, high-performance enterprise web applications across FinTech, Gaming, Energy, and Telecom.*
+
+<p>
+  <a href="https://linkedin.com">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="mailto:panchadisaipriyanka@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://shields.io" alt="Portfolio" />
+  </a>
+</p>
+
 </div>
 
 ---
@@ -28,54 +28,64 @@
 
 ---
 
-### 🛠️ Core Tech Stack
+### 💻 Tech Stack:
 
-#### **Frontend & Architecture**
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![TypeScript](https://shields.io)
-![JavaScript](https://shields.io)
-![Redux Toolkit](https://shields.io)
-![React Query](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+**Frontend & Architecture**
+<p>
+  <img src="https://shields.io" alt="React" />
+  <img src="https://shields.io" alt="Next.js" />
+  <img src="https://shields.io" alt="TypeScript" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="Redux Toolkit" />
+  <img src="https://shields.io" alt="React Query" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+</p>
 
-#### **APIs, Backend & Data**
-![GraphQL](https://shields.io)
-![Apollo GraphQL](https://shields.io)
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![REST API](https://shields.io)
+**APIs & Backend**
+<p>
+  <img src="https://shields.io" alt="GraphQL" />
+  <img src="https://shields.io" alt="Apollo GraphQL" />
+  <img src="https://shields.io" alt="Node.js" />
+  <img src="https://shields.io" alt="Express.js" />
+</p>
 
-#### **Testing, Observability & DevOps**
-![Jest](https://shields.io)
-![Testing Library](https://shields.io)
-![Playwright](https://shields.io)
-![Datadog](https://shields.io)
-![GitHub Actions](https://shields.io)
-![Jenkins](https://shields.io)
-![AWS](https://shields.io)
-![Azure](https://shields.io)
+**Testing, Monitoring & Cloud**
+<p>
+  <img src="https://shields.io" alt="Jest" />
+  <img src="https://shields.io" alt="Testing Library" />
+  <img src="https://shields.io" alt="Playwright" />
+  <img src="https://shields.io" alt="Datadog" />
+  <img src="https://shields.io" alt="GitHub Actions" />
+  <img src="https://shields.io" alt="Jenkins" />
+  <img src="https://shields.io" alt="AWS" />
+  <img src="https://shields.io" alt="Azure" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="Bitbucket" />
+</p>
 
-#### **AI-Assisted Engineering Workflow**
-![GitHub Copilot](https://shields.io)
-![Claude](https://shields.io)
-![OpenAI Codex](https://shields.io)
-![Amazon Q](https://shields.io)
+**AI Developer Tools**
+<p>
+  <img src="https://shields.io" alt="GitHub Copilot" />
+  <img src="https://shields.io" alt="Claude" />
+  <img src="https://shields.io" alt="OpenAI Codex" />
+  <img src="https://shields.io" alt="Amazon Q" />
+</p>
 
 ---
 
-### 📂 Architectural Showcases & Repositories
-> *Most of my production engineering work lives in private enterprise repositories (Experian, Entain, IBM, Accenture, TCS). Below are public architecture references and utilities:*
+### 📂 Featured Architecture & Repositories
+> *Most of my enterprise work lives in private corporate repositories (Experian, Entain, IBM, Accenture, TCS). Below are public showcases and references:*
 
 | Repository | Focus Area | Stack |
 | :--- | :--- | :--- |
-| **[Repo 1 Name](YOUR_REPO_LINK)** | Server-Driven UI (SDUI) / Component Composition Blueprint | `React` `TypeScript` `Next.js` |
-| **[Repo 2 Name](YOUR_REPO_LINK)** | Federated GraphQL & Mocked Schema Integration Starter | `GraphQL` `Apollo` `Node.js` |
-| **[Repo 3 Name](YOUR_REPO_LINK)** | High-Coverage Frontend Testing & CI/CD Template | `Playwright` `Jest` `GitHub Actions` |
+| **[SDUI Component Blueprint](YOUR_REPO_LINK)** | Server-Driven UI component composition & dynamic layout renderer | `React` `TypeScript` `Next.js` |
+| **[Federated GraphQL Starter](YOUR_REPO_LINK)** | Mocked schema integration & parallel frontend-backend workflow | `GraphQL` `Apollo` `Node.js` |
+| **[Frontend Quality & CI Pipeline](YOUR_REPO_LINK)** | High-coverage E2E testing & automated GitHub Actions quality checks | `Playwright` `Jest` `GitHub Actions` |
 
 ---
 
+### 📊 GitHub Languages
 <div align="center">
   <img src="https://vercel.app" alt="Top Languages" />
 </div>
