@@ -1,4 +1,3 @@
-
 <div align="center">
   <h1>Hi, I'm Sai Priyanka Panchadi 👋</h1>
   <h3>Principal Frontend Engineer | Frontend Platform, SDUI & Micro-Frontend Architecture</h3>
@@ -7,13 +6,13 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/sai-priyanka-panchadi-b24a5a127/">
+    <a href="https://linkedin.com">
       <img src="https://shields.io" alt="LinkedIn" />
     </a>
     <a href="mailto:panchadisaipriyanka@gmail.com">
       <img src="https://shields.io" alt="Email" />
     </a>
-    <a href="https://app-3e320.2c9a1.app.bluehost.ai/">
+    <a href="YOUR_PORTFOLIO_URL">
       <img src="https://shields.io" alt="Portfolio" />
     </a>
   </p>
@@ -71,22 +70,12 @@
 
 | Repository | Focus Area | Stack |
 | :--- | :--- | :--- |
-| **[Repo 1 Name](Private Repo)** | Server-Driven UI (SDUI) / Component Composition Blueprint | `React` `TypeScript` `Next.js` |
-| **[Repo 2 Name](Private Repo)** | Federated GraphQL & Mocked Schema Integration Starter | `GraphQL` `Apollo` `Node.js` |
-| **[Repo 3 Name](Private Repo)** | High-Coverage Frontend Testing & CI/CD Template | `Playwright` `Jest` `GitHub Actions` |
+| **[Repo 1 Name](YOUR_REPO_LINK)** | Server-Driven UI (SDUI) / Component Composition Blueprint | `React` `TypeScript` `Next.js` |
+| **[Repo 2 Name](YOUR_REPO_LINK)** | Federated GraphQL & Mocked Schema Integration Starter | `GraphQL` `Apollo` `Node.js` |
+| **[Repo 3 Name](YOUR_REPO_LINK)** | High-Coverage Frontend Testing & CI/CD Template | `Playwright` `Jest` `GitHub Actions` |
 
 ---
 
 <div align="center">
   <img src="https://vercel.app" alt="Top Languages" />
 </div>
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=saiPriyankaPanchadi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=saiPriyankaPanchadi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=saiPriyankaPanchadi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=saiPriyankaPanchadi&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
