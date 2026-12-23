@@ -1,9 +1,86 @@
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-priyanka-panchadi-b24a5a127/) 
+<div align="center">
+  <h1>Hi, I'm Sai Priyanka Panchadi 👋</h1>
+  <h3>Principal Frontend Engineer | Frontend Platform, SDUI & Micro-Frontend Architecture</h3>
+  <p>
+    <em>9+ years building scalable, high-performance enterprise web applications across FinTech, Consumer Gaming, Energy, and Telecom.</em>
+  </p>
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![SonarLint](https://img.shields.io/badge/SonarLint-CB2029?style=for-the-badge&logo=SONARLINT&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
+  <p>
+    <a href="https://www.linkedin.com/in/sai-priyanka-panchadi-b24a5a127/">
+      <img src="https://shields.io" alt="LinkedIn" />
+    </a>
+    <a href="mailto:panchadisaipriyanka@gmail.com">
+      <img src="https://shields.io" alt="Email" />
+    </a>
+    <a href="https://app-3e320.2c9a1.app.bluehost.ai/">
+      <img src="https://shields.io" alt="Portfolio" />
+    </a>
+  </p>
+</div>
+
+---
+
+### 🚀 Engineering Impact & Highlights
+* 🏗️ **Current Role:** Principal Engineer at **Ascendion (for Experian)** — architecting reusable **Server-Driven UI (SDUI)** component composition systems and **Micro-Frontend** workflows using React, TypeScript, and Next.js.
+* ⚡ **Performance & Scale:** Improved application performance by **35%**, boosted Google Lighthouse scores from **72 → 95** across multi-brand environments, and cut build times by **40%** at Entain.
+* 🧪 **Quality & Observability:** Raised unit-test coverage to **90%+** and integrated **Datadog RUM**, **Tide** test coverage reporting, and automated **GitHub Actions** security/quality pipelines.
+* 🌍 **Enterprise Pedigree:** Delivered mission-critical UI platforms across **Experian**, **Entain**, **IBM**, **Accenture**, and **TCS** (including onsite deployment in Ireland).
+
+---
+
+### 🛠️ Core Tech Stack
+
+#### **Frontend & Architecture**
+![React](https://shields.io)
+![Next.js](https://shields.io)
+![TypeScript](https://shields.io)
+![JavaScript](https://shields.io)
+![Redux Toolkit](https://shields.io)
+![React Query](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+
+#### **APIs, Backend & Data**
+![GraphQL](https://shields.io)
+![Apollo GraphQL](https://shields.io)
+![Node.js](https://shields.io)
+![Express.js](https://shields.io)
+![REST API](https://shields.io)
+
+#### **Testing, Observability & DevOps**
+![Jest](https://shields.io)
+![Testing Library](https://shields.io)
+![Playwright](https://shields.io)
+![Datadog](https://shields.io)
+![GitHub Actions](https://shields.io)
+![Jenkins](https://shields.io)
+![AWS](https://shields.io)
+![Azure](https://shields.io)
+
+#### **AI-Assisted Engineering Workflow**
+![GitHub Copilot](https://shields.io)
+![Claude](https://shields.io)
+![OpenAI Codex](https://shields.io)
+![Amazon Q](https://shields.io)
+
+---
+
+### 📂 Architectural Showcases & Repositories
+> *Most of my production engineering work lives in private enterprise repositories (Experian, Entain, IBM, Accenture, TCS). Below are public architecture references and utilities:*
+
+| Repository | Focus Area | Stack |
+| :--- | :--- | :--- |
+| **[Repo 1 Name](Private Repo)** | Server-Driven UI (SDUI) / Component Composition Blueprint | `React` `TypeScript` `Next.js` |
+| **[Repo 2 Name](Private Repo)** | Federated GraphQL & Mocked Schema Integration Starter | `GraphQL` `Apollo` `Node.js` |
+| **[Repo 3 Name](Private Repo)** | High-Coverage Frontend Testing & CI/CD Template | `Playwright` `Jest` `GitHub Actions` |
+
+---
+
+<div align="center">
+  <img src="https://vercel.app" alt="Top Languages" />
+</div>
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=saiPriyankaPanchadi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=saiPriyankaPanchadi&theme=dark&hide_border=false)<br/>
